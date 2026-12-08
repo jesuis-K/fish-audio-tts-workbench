@@ -1,6 +1,8 @@
 
 # 🎙️ Fish Audio API Workbench
 
+![Fish Audio TTS Workbench](fish-audio-tts-workbench.png)
+
 A lightweight, user-friendly Python web interface built with Gradio to streamline long-form audio production for YouTube radio content. This project is a customized WebUI built upon **Fish Audio's** Text-to-Speech capabilities.
 
 ## 💡 Features
