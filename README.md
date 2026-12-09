@@ -1,56 +1,66 @@
-
-# 🎙️ Fish Audio API Workbench
-
-![Fish Audio TTS Workbench](fish-audio-tts-workbench.png)
-
-A lightweight, user-friendly Python web interface built with Gradio to streamline long-form audio production for YouTube radio content. This project is a customized WebUI built upon **Fish Audio's** Text-to-Speech capabilities.
-
-## 💡 Features
-
-* **Dual-Model Cost Control:** Separates free models (S3-Pro-Free) for tone testing from paid models for final output to optimize API usage costs.
-* **Dual-Speaker ID Routing:** Automatically splits dialogue by speaker tags (`<|speaker:0|>`, `<|speaker:1|>`) to assign different cloud voice IDs in one script, overcoming the single-ID limit of the official API.
-* **Exact Silence Insertion (`[pause: seconds]`):** Inserts precise millisecond-accurate WAV silence frames directly into the merged audio, eliminating the need for manual post-production cutting.
-* **Sentence-Aware Text Splitting:** Automatically splits long scripts only after complete sentences (`。`, `！`, `？`, `.`, `!`, `?`) to prevent API timeouts while keeping vocal tone natural.
-* **5-Slot Rolling History:** Automatically retains only the 5 most recent merged WAV files to prevent accidental overwrites without cluttering local storage.
-
-
-## 🚀 Quick Start
-1. Install dependencies:
-   pip install -r requirements.txt
-
-2. Run the web application:
-   python app.py
-
-## 🙏 Acknowledgments & Attribution
-* **Fish Audio:** This project modifies and extends interfaces/APIs from [Fish Audio](https://github.com/fishaudio). All core TTS models, APIs, and original upstream code belong to their respective authors and contributors.
-
-## ⚠️ Disclaimer & License
-* **API Usage & Costs:** Users must provide their own Fish Audio API keys. You are solely responsible for any API usage costs incurred while running this tool.
-* **License:** This project follows the open-source license terms of the upstream Fish Audio repository (typically Apache-2.0 / BSD-3-Clause / CC-BY-NC-SA-4.0 depending on the specific model/repo used). Please ensure compliance with Fish Audio's terms of service when generating commercial audio.
-
--
-
 # 🎙️ Fish Audio API 工作台（繁體中文版）
 
-這是一套專為 **YouTube 長影片配音、雙人 Podcast 與電台節目** 打造的繁體中文網頁操作介面（Gradio WebUI），直連 **Fish Audio 官方雲端 API**（。
+![Fish Audio TTS Workbench](https://github.com)
 
-## ✨ 獨家生產力亮點
+這是一套專為 **YouTube 長影片配音、雙人 Podcast 與電台節目** 打造的繁體中文網頁操作介面（Gradio WebUI），直連 **Fish Audio 官方Pay-as-yo-go的雲端 API**，提供最新2-12-2026發怖的 `"s3-pro"`, `"drama-3"`, `"s1"`, `"speech-1.6` 及 `"s3-pro-free"`。
+
+## ✨ 功能
+
 * **💰 `s3-pro-free` 免費試聽 / `s3-pro` 正式出片切換：** 可先使用免費額度模型（`s3-pro-free`）反覆測試語氣與停頓節奏，確認滿意後再一鍵切換至旗艦模型（`s3-pro`）輸出最終成品，大幅降低 API 試錯成本。
-* **🎭 雙角色 Reference ID 接駁語音：** 支援同時設定兩組主播模型 ID，可直接在同一份講稿中編排雙人對談或「旁白＋角色」有聲書並自動無縫接駁，省去分開生成與進剪輯軟體手動對軌的時間。
 * **⏱️ 精準秒數停頓（`[pause: seconds]`）：** 在講稿中直接寫入停頓標籤（如 `[pause: 1.5]`），後端會自動生成對應秒數的純淨 WAV 靜音幀並無縫拼接，產出即為成品節奏。
 * **🧠 長文自動斷句合併：** 針對數千字長文嚴格辨識完整句尾標點（`。`、`！`、`？`、`.`、`!`、`?`）進行切分，避免句子中間截斷導致語氣突兀，同時解決單次 API 請求逾時問題並自動合併為單一完整音檔。
+* **🎭 雙角色 Reference ID 接駁語音：** 支援同時設定兩組主播模型 ID，可直接在同一份講稿中編排雙人對談或「旁白＋角色」有聲書並自動無縫接駁。
 * **🗂️ 5 組滾動式歷史紀錄暫存：** 自動保留最近 5 次生成的完整合併音檔，方便隨時回聽對比不同版本、防止誤操作覆蓋，同時自動清理過舊暫存不佔空間。
 
 ## 🚀 快速開始
-1. 下載專案並安裝必要套件：
+
+1. **下載專案並安裝必要套件：**
+   ```bash
    git clone https://github.com/jesuis-K/fish-audio-tts-workbench.git
    cd fish-audio-tts-workbench
    pip install -r requirements.txt
+   ```
 
-2. 啟動工作台：
+2. **啟動工作台：**
+   ```bash
    python app.py
+   ```
 
 ## 🙏 Acknowledgments & Disclaimer（致謝與免責聲明）
-* **Attribution:** This project modifies and extends interfaces/APIs from [Fish Audio](https://github.com/fishaudio). All core TTS models, APIs, and upstream code belong to their respective authors.
+
+* **Attribution:** This project modifies and extends interfaces/APIs from Fish Audio. All core TTS models, APIs, and upstream code belong to their respective authors.
+* **API Costs & License:** Users must provide their own Fish Audio API keys (Pay-as-you-go) and are solely responsible for any API usage costs. Commercial usage must comply with Fish Audio's Terms of Service and upstream model licenses (e.g., Apache-2.0 / BSD-3-Clause / CC-BY-NC-SA-4.0).
+
+---
+
+# 🎙️ Fish Audio API Workbench (Traditional Chinese Edition)
+
+A Traditional Chinese web interface (Gradio WebUI) built specifically for **YouTube long-form voiceovers, dual-host podcasts, and radio shows**. It connects directly to the **official Fish Audio Pay-as-you-go Cloud API**, providing the latest models released on 2-12-2026: `"s3-pro"`, `"drama-3"`, `"s1"`, `"speech-1.6"`, and `"s3-pro-free"`.
+
+## ✨ Features
+
+* **💰 `s3-pro-free` Free Preview / `s3-pro` Final Output Switching:** Repeatedly test vocal tones and pause pacing using the free tier model (`s3-pro-free`), then switch to the flagship model (`s3-pro`) with one click to export the final product, significantly reducing API trial-and-error costs.
+* **⏱️ Exact Second Pauses (`[pause: seconds]`):** Write pause tags directly into your script (e.g., `[pause: 1.5]`), and the backend automatically generates pure WAV silence frames of the corresponding duration and stitches them seamlessly, producing ready-to-use pacing.
+* **🧠 Sentence-Aware Long-Form Splitting & Merging:** Strictly identifies complete sentence-ending punctuation (`。`, `！`, `？`, `.`, `!`, `?`) to split scripts of thousands of characters, avoiding awkward mid-sentence cutoffs while solving single API request timeouts and automatically merging into a single complete audio file.
+* **🎭 Dual-Role Reference ID Voice Stitching:** Supports configuring two host model IDs simultaneously, allowing you to script dual-host dialogues or "narrator + character" audiobooks within the same script with automatic seamless stitching.
+* **🗂️ 5-Slot Rolling History Cache:** Automatically retains the 5 most recently generated full merged audio files for easy playback comparison across versions and to prevent accidental overwrites, while automatically cleaning up older caches to save space.
+
+## 🚀 Quick Start
+
+1. **Clone the project and install required packages:**
+   ```bash
+   git clone https://github.com/jesuis-K/fish-audio-tts-workbench.git
+   cd fish-audio-tts-workbench
+   pip install -r requirements.txt
+   ```
+
+2. **Launch the workbench:**
+   ```bash
+   python app.py
+   ```
+
+## 🙏 Acknowledgments & Disclaimer
+
+* **Attribution:** This project modifies and extends interfaces/APIs from Fish Audio. All core TTS models, APIs, and upstream code belong to their respective authors.
 * **API Costs & License:** Users must provide their own Fish Audio API keys (Pay-as-you-go) and are solely responsible for any API usage costs. Commercial usage must comply with Fish Audio's Terms of Service and upstream model licenses (e.g., Apache-2.0 / BSD-3-Clause / CC-BY-NC-SA-4.0).
 EOF
