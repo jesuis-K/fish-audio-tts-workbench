@@ -2,7 +2,7 @@
 
 ![Fish Audio TTS Workbench](https://github.com)
 
-這是一套專為 **YouTube 長影片配音、雙人 Podcast 與電台節目** 打造的繁體中文網頁操作介面（Gradio WebUI），直連 **Fish Audio 官方Pay-as-yo-go的雲端 API**，提供最新2-12-2026發怖的 `"s3-pro"`, `"drama-3"`, `"s1"`, `"speech-1.6` 及 `"s3-pro-free"`。
+這是一套專為 **YouTube 長影片配音、雙人 Podcast 與電台節目** 打造的繁體中文網頁操作介面（Gradio WebUI），直連 **Fish Audio 官方Pay-as-yo-go的雲端 API**，提供最新2-12-2026發怖的 `"s3-pro"`, `"drama-3"` 及 `"s3-pro-free"`。
 
 ## ✨ 功能
 
@@ -36,7 +36,7 @@
 
 # 🎙️ Fish Audio API Workbench (Traditional Chinese Edition)
 
-A Traditional Chinese web interface (Gradio WebUI) built specifically for **YouTube long-form voiceovers, dual-host podcasts, and radio shows**. It connects directly to the **official Fish Audio Pay-as-you-go Cloud API**, providing the latest models released on 2-12-2026: `"s3-pro"`, `"drama-3"`, `"s1"`, `"speech-1.6"`, and `"s3-pro-free"`.
+A Traditional Chinese web interface (Gradio WebUI) built specifically for **YouTube long-form voiceovers, dual-host podcasts, and radio shows**. It connects directly to the **official Fish Audio Pay-as-you-go Cloud API**, providing the latest models released on 2-12-2026: `"s3-pro"`, `"drama-3"` and `"s3-pro-free"`.
 
 ## ✨ Features
 
