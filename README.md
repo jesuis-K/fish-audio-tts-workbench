@@ -1,4 +1,4 @@
-# 🎙️ Fish Audio API 工作台（繁體中文版）
+# 🎙️ Fish Audio TTS API 工作台（繁體中文版）
 
 ![Fish Audio TTS Workbench](https://github.com)
 
@@ -34,7 +34,7 @@
 
 ---
 
-# 🎙️ Fish Audio API Workbench (Traditional Chinese Edition)
+# 🎙️ Fish Audio TTS API Workbench (Traditional Chinese Edition)
 
 A Traditional Chinese web interface (Gradio WebUI) built specifically for **YouTube long-form voiceovers, dual-host podcasts, and radio shows**. It connects directly to the **official Fish Audio Pay-as-you-go Cloud API**, providing the latest models released on 2-12-2026: `"s3-pro"`, `"drama-3"` and `"s3-pro-free"`.
 
