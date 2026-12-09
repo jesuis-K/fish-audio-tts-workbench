@@ -6,6 +6,7 @@
 
 ## ✨ 功能
 
+* **📊 雙語時長預估器：** 自動過濾控制標籤，分別計算中文字數與英文單字數（並加計自訂停頓秒數），在實際生成前精準預估總音檔長度。
 * **💰 `s3-pro-free` 免費試聽 / `s3-pro` 正式出片切換：** 可先使用免費額度模型（`s3-pro-free`）反覆測試語氣與停頓節奏，確認滿意後再一鍵切換至旗艦模型（`s3-pro`）輸出最終成品，大幅降低 API 試錯成本。
 * **⏱️ 精準秒數停頓（`[pause: seconds]`）：** 在講稿中直接寫入停頓標籤（如 `[pause: 1.5]`），後端會自動生成對應秒數的純淨 WAV 靜音幀並無縫拼接，產出即為成品節奏。
 * **🧠 長文自動斷句合併：** 針對數千字長文嚴格辨識完整句尾標點（`。`、`！`、`？`、`.`、`!`、`?`）進行切分，避免句子中間截斷導致語氣突兀，同時解決單次 API 請求逾時問題並自動合併為單一完整音檔。
@@ -39,6 +40,7 @@ A Traditional Chinese web interface (Gradio WebUI) built specifically for **YouT
 
 ## ✨ Features
 
+* **📊 Bilingual Duration Estimator:** Strips out control tags and calculates Chinese characters and English words separately (plus custom pauses) to accurately predict total audio length before generation.
 * **💰 `s3-pro-free` Free Preview / `s3-pro` Final Output Switching:** Repeatedly test vocal tones and pause pacing using the free tier model (`s3-pro-free`), then switch to the flagship model (`s3-pro`) with one click to export the final product, significantly reducing API trial-and-error costs.
 * **⏱️ Exact Second Pauses (`[pause: seconds]`):** Write pause tags directly into your script (e.g., `[pause: 1.5]`), and the backend automatically generates pure WAV silence frames of the corresponding duration and stitches them seamlessly, producing ready-to-use pacing.
 * **🧠 Sentence-Aware Long-Form Splitting & Merging:** Strictly identifies complete sentence-ending punctuation (`。`, `！`, `？`, `.`, `!`, `?`) to split scripts of thousands of characters, avoiding awkward mid-sentence cutoffs while solving single API request timeouts and automatically merging into a single complete audio file.
