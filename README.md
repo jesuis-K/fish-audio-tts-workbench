@@ -1,6 +1,6 @@
 # 🎙️ Fish Audio TTS API 工作台（繁體中文版）
 
-![Fish Audio TTS Workbench](https://github.com)
+![Fish Audio TTS Workbench](./fish-audio-tts-workbench.png)
 
 這是一套專為 **YouTube 長影片配音、雙人 Podcast 與電台節目** 打造的繁體中文網頁操作介面（Gradio WebUI），直連 **Fish Audio 官方Pay-as-yo-go的雲端 API**，提供最新2-12-2026發怖的 `"s3-pro"`, `"drama-3"` 及 `"s3-pro-free"`。
 
