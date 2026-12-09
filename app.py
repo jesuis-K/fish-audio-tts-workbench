@@ -326,7 +326,7 @@ def synthesize(api_key, model_ver, text, ref_id_a, ref_id_b, audio_a, text_a, au
 init_hist = get_history_list()
 init_hist_val = init_hist[0][1] if init_hist else None
 
-with gr.Blocks(title="Fish Audio 雲端旗艦電台工作台", theme=gr.themes.Soft()) as demo:
+with gr.Blocks(title="Fish Audio 雲端 API 工作台", theme=gr.themes.Soft()) as demo:
     gr.Markdown("# 🎙️ Fish Audio 官方雲端 API 工作台")
     gr.Markdown("採用 Pay-as-you-go 按量計費 | 支援官網所有主播 ID、長文自動分段合併、最多暫存 5 個完整 WAV")
 
@@ -342,7 +342,7 @@ with gr.Blocks(title="Fish Audio 雲端旗艦電台工作台", theme=gr.themes.S
             model_ver_in = gr.Dropdown(
                 choices=["drama-3", "s3-pro", "s3-pro-free", "s1", "speech-1.6"],
                 value="drama-3",
-                label="官方雲端模型引擎（推薦 s3-Pro）",
+                label="官方雲端模型（推薦最新模型 s3-Pro）",
                 scale=1
             )
             save_key_btn = gr.Button("💾 記住 API Key", scale=1)
