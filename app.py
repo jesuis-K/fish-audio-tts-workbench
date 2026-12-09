@@ -340,7 +340,7 @@ with gr.Blocks(title="Fish Audio 雲端 API 工作台", theme=gr.themes.Soft()) 
                 scale=3
             )
             model_ver_in = gr.Dropdown(
-                choices=["drama-3", "s3-pro", "s3-pro-free", "s1", "speech-1.6"],
+                choices=["drama-3", "s3-pro", "s3-pro-free"],
                 value="drama-3",
                 label="官方雲端模型（推薦最新模型 s3-Pro）",
                 scale=1
@@ -404,7 +404,7 @@ with gr.Blocks(title="Fish Audio 雲端 API 工作台", theme=gr.themes.Soft()) 
                 temp_in = gr.Slider(0.1, 1.0, value=0.7, step=0.05, label="情緒起伏 (Temperature)")
                 top_p_in = gr.Slider(0.1, 1.0, value=0.7, step=0.05, label="穩定度 (Top-P)")
 
-            btn = gr.Button("🚀 立即透過雲端生成完整電台音訊", variant="primary", size="lg")
+            btn = gr.Button("🚀 立即透過雲端生成完整音訊", variant="primary", size="lg")
 
         with gr.Column(scale=1):
             history_dropdown = gr.Dropdown(
