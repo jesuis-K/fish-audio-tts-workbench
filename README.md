@@ -26,7 +26,10 @@
    ```bash
    python app.py
    ```
+Demo:
 
+https://github.com/jesuis-K/fish-audio-tts-workbench/raw/main/Demo_github.mp4
+   
 ## 🙏 Acknowledgments & Disclaimer（致謝與免責聲明）
 
 * **Attribution:** This project modifies and extends interfaces/APIs from Fish Audio. All core TTS models, APIs, and upstream code belong to their respective authors.
