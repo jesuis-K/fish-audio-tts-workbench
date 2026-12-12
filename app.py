@@ -91,6 +91,7 @@ def get_dropdown_choices(is_speaker_b=False):
 def save_voice_preset(name, ref_id, audio_path, ref_text):
     if not name.strip():
         raise gr.Error("請輸入角色名稱（例如：官網知性女聲）！")
+    os.makedirs(VOICE_DIR, exist_ok=True)
     voices = load_voices()
     if ref_id and ref_id.strip():
         voices[name.strip()] = {"type": "id", "ref_id": ref_id.strip(), "audio": None, "text": ""}
