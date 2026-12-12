@@ -1,0 +1,36 @@
+# Fish Audio 工作台本機敏感資料與生成檔
+api_config.json
+saved_voices/
+temp_history/
+*.wav
+
+# Python 虛擬環境與快取（Windows & macOS 通用）
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+ENV/
+pip-log.txt
+
+# macOS（MacBook）系統暫存檔
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows 系統暫存檔
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# 編輯器與環境變數設定（雙平台通用）
+.vscode/
+.idea/
+*.swp
+*.swo
+.env
